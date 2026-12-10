@@ -34,7 +34,8 @@ public class MainManager : MonoBehaviour
 
     //Code related to saving and loading the color
 
-   
+    //we wrap the color in a class as Json utility need it. And mark this class as Serializable.
+    //If we ever want to save more thing (like name, or score etc..) we can just add it to that class!
     [System.Serializable]
     class SaveData
     {
